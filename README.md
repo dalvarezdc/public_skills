@@ -3,7 +3,7 @@ Compendium of skills that are usable by the public, targeted to create good impl
 
 ---
 
-# Building Elite Claude Code Skills: The 1% Framework
+# Building Elite Claude Code Skills: Better Performance Framework
 
 This document outlines the high-performance architectural framework for building Claude Code skills, as discussed in the video "How to Use Claude Code Skills Like the 1%."
 
@@ -42,7 +42,7 @@ When the task requires actual compute power (e.g., API calls, image editing, fil
 * Create a script in the `scripts/` folder.
 * The `skill.md` should contain minimal instructions: *"If [Condition X], run `scripts/your-script.py` with [Arguments]."*
 
-## 4. Best Practices for the 1%
+## 4. Best Practices for Best Performance%
 * **Curate, Don't Collect:** Aim for a library of 20–30 highly refined, specific skills rather than hundreds of generic ones.
 * **Isolate Issues for Troubleshooting:**
     * **Follows wrong process?** Edit `skill.md`.
