@@ -1,3 +1,21 @@
+# Building Elite Claude Code Skills: The 1% Framework
+
+This document outlines the high-performance architectural framework for building Claude Code skills, as discussed in the video "How to Use Claude Code Skills Like the 1%."
+
+## 1. Core Philosophy: Progressive Disclosure
+The secret to high-performance AI agents is **progressive disclosure**—providing the agent with only the relevant information at the exact moment it is needed. This avoids context bloat, improves speed, and increases the accuracy of skill activation.
+
+## 2. Standard Directory Structure
+Organize every skill into a self-contained directory. This modular approach ensures that processes, knowledge, and execution tools remain isolated, making debugging significantly easier.
+
+```text
+skill-name/
+├── skill.md            # The "SOP" (Process & YAML front matter)
+├── references/         # Knowledge base (markdown/text files)
+└── scripts/            # Executable code (python/bash/js)
+
+
+
 # public_skills
 Compendium of skills that are usable by the public, targeted to create good implementation practices
 
@@ -11,11 +29,12 @@ The secret to high-performance AI agents is progressive disclosure—providing t
 2. Standard Directory Structure
 Organize every skill into a self-contained directory. This modular approach ensures that processes, knowledge, and execution tools remain isolated, making debugging significantly easier.
 
+```
 skill-name/
 ├── skill.md            # The "SOP" (Process & YAML front matter)
 ├── references/         # Knowledge base (markdown/text files)
 └── scripts/            # Executable code (python/bash/js)
-
+```
 
 3. Component Breakdown
 
